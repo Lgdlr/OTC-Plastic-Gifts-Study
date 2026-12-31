@@ -52,20 +52,15 @@
 
 ---
 
-### 3.2 依「年份（Time）」與「單一通路」之材質分佈比較
-- **年度趨勢與分解（Time Breakdown）**：
-  - **2024 年**：共 13 項（佔總量 26.0%），四大材質分佈最平均（聚酯纖維娃娃/3D 複合類 4 項居首，其餘各 3 項）。
-  - **2025 年**：達 3 年高峰（21 項，佔總量 42.0%，較 2024 年增加 8 項 / +61.5%），以 ABS 積木/微縮模型、聚酯纖維娃娃/3D 複合類與壓克力立牌/吊飾各 6 項為大宗。
-  - **2026 年**：共 16 項（佔總量 32.0%，較 2025 年減少 5 項 / -23.8%），轉向以 PVC 軟膠公仔/吊飾（6 項）與 ABS 積木/微縮模型（5 項）為主，兩者合計佔該年度 68.8%。
+### 3.2 依「年份」與「單一通路」之材質分佈比較
+- **年度趨勢**：2024 年共 13 項、2025 年達高峰（21 項，ABS 積木/模型、壓克力與絨毛複合類各佔 6 項）、2026 年共 16 項（PVC 軟膠公仔 6 項與 ABS 積木/模型 5 項合計佔比近七成）。
 
-| 年份 | 佔總量比例 | ABS積木/微縮模型 | 聚酯纖維娃娃/3D複合類 | PVC軟膠公仔/吊飾 | 壓克力(PMMA)立牌/吊飾 | 合計 |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **2024** | 26.0% | 3 | 4 | 3 | 3 | **13** |
-| **2025** | 42.0% | 6 | 6 | 3 | 6 | **21** |
-| **2026** | 32.0% | 5 | 3 | 6 | 2 | **16** |
-| **總計** | **100.0%** | **14** | **13** | **12** | **11** | **50** |
-
-> **資料一致性備註**：目前側邊圖表元件（`bar_chart`）顯示的 4 類總數為 44 項（PVC 12、ABS 11、聚酯纖維/3D 複合 11、壓克力 10），與本 README 既有 50 項資料庫存在 6 項差異；若為後續清洗或篩選後的版本，建議同步更新第 2.2 節與圖 1–3。
+| 年份 | ABS積木/微縮模型 | 聚酯纖維娃娃/3D複合類 | PVC軟膠公仔/吊飾 | 壓克力(PMMA)立牌/吊飾 | 合計 |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **2024** | 3 | 4 | 3 | 3 | **13** |
+| **2025** | 6 | 6 | 3 | 6 | **21** |
+| **2026** | 5 | 3 | 6 | 2 | **16** |
+| **總計** | **14** | **13** | **12** | **11** | **50** |
 
 - **通路差異（含跨通路活動計次，共 66 次）**：
   - **超商（7-11 出現 22 次、全家 8 次）**：高度集中於 **ABS 積木/微縮模型**（7-11 佔 10 項），常搭配飲料零食推出品牌販賣機、攤車與組裝積木。
@@ -99,6 +94,17 @@
 
 ---
 
+### 3.4 各通路之「1–7 號塑膠回收標誌」組成結構（雙聯圖交叉分析）
+為進一步探討不同開架通路的贈品在後端回收分類上的結構差異，本節將跨通路活動拆解為單一通路（共 66 次）後，與 1–7 號回收標誌主分類進行交叉分析：
+- **超商通路（7-11、全家）**：**7 號 OTHER（ABS / 壓克力）** 佔比超過六成（7-11 達 63.6%、全家達 62.5%），主因來自高比例的硬質微縮模型與組裝積木。
+- **藥妝通路（屈臣氏、康是美、寶雅）**：**3 號 PVC**（如屈臣氏達 42.9%）與 **7 號複合材質（PET/PP 絨毛娃娃）** 合計佔比皆超過六成，反映 IP 聯名軟膠與絨毛吊飾帶來的回收與拆解挑戰。
+
+![各通路之1~7號塑膠回收標誌組成結構](./image/fig4_channel_ric_composition.png)
+
+> **圖 4 說明**：採雙聯圖設計對照各通路在回收分類上的絕對數量與相對結構。左圖呈現各通路贈品在不同回收標誌下的**出現次數（共 66 次）**，右圖則以 **100% 堆疊長條圖**標準化呈現各通路內部的回收材質比例。透過雙圖對照，可清楚看出超商通路集中於硬質 7 號 OTHER（ABS/壓克力），而藥妝通路則有顯著更高比例的 3 號 PVC 與 7 號複合材質絨毛小物。
+
+---
+
 ## 4. 結論與環境意涵（Conclusions）
 
 1. **高度依賴非主流回收塑料（7 號與 3 號佔 100%）**：50 項開架贈品無一屬於常見單一容器塑料（1 號 PET、2 號 HDPE、5 號 PP），而是全數落入 **7 號 OTHER（含複合材質，共 76.0%）** 或 **3 號 PVC（24.0%）**，後端回收分選與再利用難度極高。
@@ -109,7 +115,7 @@
 
 ## 5. 如何執行與重現圖表（How to Run）
 
-在 Google Colab 或本機 Python 環境執行以下程式碼，即可自動下載 `NotoSansTC` 繁體中文字型、讀取 `data/` 內的 CSV 並將三張圖表輸出至 `image/` 資料夾（執行前請確認 `CSV_PATH` 與實際檔案位置一致，若下載字型遇網路逾時建議改用本機快取）：
+在 Google Colab 或本機 Python 環境執行以下程式碼，即可自動下載 `NotoSansTC` 繁體中文字型、讀取 `data/` 內的 CSV 並將四張圖表輸出至 `image/` 資料夾（執行前請確認 `CSV_PATH` 與實際檔案位置一致，若下載字型遇網路逾時建議改用本機快取）：
 
 ```python
 import os, urllib.request
@@ -122,7 +128,7 @@ font_path = 'NotoSansTC-Regular.otf'
 if os.path.exists(font_path) and os.path.getsize(font_path) < 100000:
     os.remove(font_path)
 if not os.path.exists(font_path):
-    url = '[https://github.com/googlefonts/noto-cjk/raw/main/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf](https://github.com/googlefonts/noto-cjk/raw/main/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf)'
+    url = 'https://github.com/googlefonts/noto-cjk/raw/main/Sans/OTF/TraditionalChinese/NotoSansCJKtc-Regular.otf'
     urllib.request.urlretrieve(url, font_path)
 
 zh_font = fm.FontProperties(fname=font_path)
@@ -242,3 +248,50 @@ for bar in bars2:
 plt.tight_layout()
 plt.savefig('image/fig3_ric_1_to_7.png', dpi=300, bbox_inches='tight')
 plt.close(fig)
+
+# 6. 輸出圖 4：各通路之「1~7號塑膠回收標誌」組成結構（雙聯圖）-> image/fig4_channel_ric_composition.png
+ch_ric = pd.crosstab(df_exp['通路單項'], df_exp['回收標誌分類(1~7號)'])
+ch_ric = ch_ric.loc[ch_ric.sum(axis=1).sort_values(ascending=False).index]
+ch_ric_pct = ch_ric.div(ch_ric.sum(axis=1), axis=0) * 100
+ric_colors = ['#E15759', '#4E79A7', '#59A14F']
+
+fig, axes = plt.subplots(1, 2, figsize=(15, 6), dpi=150)
+
+# 左圖：各通路出現次數堆疊長條圖
+ch_ric.plot(kind='bar', stacked=True, ax=axes[0], color=ric_colors, width=0.55, edgecolor='#333333', linewidth=0.7)
+axes[0].set_title(f'各通路之回收標誌「出現次數」分佈（共 {total_channel_hits} 次）', fontproperties=zh_font, fontsize=12, pad=12)
+axes[0].set_xlabel('通路（跨通路活動各自計入）', fontproperties=zh_font, fontsize=11)
+axes[0].set_ylabel('出現次數（次）', fontproperties=zh_font, fontsize=11)
+axes[0].tick_params(axis='x', rotation=0)
+for label in axes[0].get_xticklabels():
+    label.set_fontproperties(zh_font)
+    label.set_fontsize(10)
+axes[0].set_ylim(0, ch_ric.sum(axis=1).max() * 1.2)
+axes[0].grid(axis='y', linestyle='--', alpha=0.4)
+axes[0].spines['top'].set_visible(False)
+axes[0].spines['right'].set_visible(False)
+for idx, total in enumerate(ch_ric.sum(axis=1)):
+    axes[0].annotate(f'{total} 次', xy=(idx, total), xytext=(0, 4), textcoords='offset points', ha='center', va='bottom', fontproperties=zh_font, fontsize=10)
+
+# 右圖：各通路回收標誌 100% 堆疊比例圖
+ch_ric_pct.plot(kind='bar', stacked=True, ax=axes[1], color=ric_colors, width=0.55, edgecolor='#333333', linewidth=0.7)
+axes[1].set_title('各通路之回收標誌「比例結構」（100% 堆疊）', fontproperties=zh_font, fontsize=12, pad=12)
+axes[1].set_xlabel('通路（跨通路活動各自計入）', fontproperties=zh_font, fontsize=11)
+axes[1].set_ylabel('佔比（%）', fontproperties=zh_font, fontsize=11)
+axes[1].set_ylim(0, 108)
+axes[1].tick_params(axis='x', rotation=0)
+for label in axes[1].get_xticklabels():
+    label.set_fontproperties(zh_font)
+    label.set_fontsize(10)
+axes[1].grid(axis='y', linestyle='--', alpha=0.4)
+axes[1].spines['top'].set_visible(False)
+axes[1].spines['right'].set_visible(False)
+
+handles, labels = axes[0].get_legend_handles_labels()
+axes[0].legend_.remove()
+axes[1].legend_.remove()
+fig.legend(handles, labels, loc='upper center', bbox_to_anchor=(0.5, 1.03), ncol=3, frameon=True, prop=zh_font, fontsize=9.5)
+plt.tight_layout(rect=[0, 0, 1, 0.95])
+plt.savefig('image/fig4_channel_ric_composition.png', dpi=300, bbox_inches='tight')
+plt.close(fig)
+```
